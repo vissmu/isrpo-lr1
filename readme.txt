@@ -1,2 +1,1 @@
-Hello!
-New feature line
+Это строка из ветки master
